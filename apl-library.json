@@ -1,0 +1,20 @@
+{
+  "name": "propelauth_byo",
+  "package": "propelauth-byo",
+  "version": "1.0.0",
+  "title": "مكتبة propelauth_byo للغة APL",
+  "description": "مكتبة propelauth_byo للغة APL. كلمات عربية للغة APL تلف حزمة propelauth_byo.",
+  "entry": "propelauth_byo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "propelauth-byo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "propelauth_byo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-propelauth_byo"
+}
