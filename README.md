@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة propelauth_byo للغة APL
 
 مكتبة propelauth_byo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `propelauth_byo`.
